@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172aff;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #020617;
+}
+
+nav ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        padding: 0;
+    }
+}
+
+.about {
+    text-align: center;
+    padding: 30px;
+}
+
+.about-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background: #020617;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+
+.about-image img {
+    width: 180px;
+    border-radius: 50%;
+}
+
+.about-info p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+@media (min-width: 600px) {
+    .about-card {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .about-image img {
+        width: 200px;
+    }
+}
+
+@media (min-width: 900px) {
+    .about-card {
+        padding: 30px;
+        gap: 40px;
+    }
+
+    .about-info p {
+        font-size: 18px;
+    }
+}
+
+footer {
+    background: #020617;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-text {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social a {
+    color: white;
+    font-size: 20px;
+    max-width: 10%;
+    padding-left: 30px;                                                                                                                                                                                                                                                       ;
+}
+.footer-social a img{
+    width: 60px;
+    height: 60px;
+}
